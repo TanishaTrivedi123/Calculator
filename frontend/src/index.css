@@ -1,0 +1,17 @@
+/* Prevent horizontal scroll */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Make sure root also safe */
+#root {
+  overflow-x: hidden;
+}
+
+/* Prevent accidental drag scroll */
+* {
+  box-sizing: border-box;
+}

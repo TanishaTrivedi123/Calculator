@@ -1,0 +1,116 @@
+.homeContainer {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #2d2d44);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: white;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heading h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #00d4ff;
+}
+
+.heading p {
+    font-size: 1.1rem;
+    color: #d1d1d1;
+}
+
+.card {
+    width: 850px;
+    max-width: 95%;
+    background-color: #2f2f46;
+    border-radius: 20px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.imageContainer {
+    flex: 1;
+    background-color: #24243a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.imageContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 23px;
+}
+
+.formContainer {
+    flex: 1;
+    padding: 40px;
+}
+
+.formContainer h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #00d4ff;
+}
+
+.formContainer form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.formContainer input {
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background-color: #1e1e2f;
+    color: white;
+    font-size: 1rem;
+}
+
+.formContainer input::placeholder {
+    color: #aaa;
+}
+
+.formContainer button {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00d4ff;
+    color: black;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formContainer button:hover {
+    background-color: #00b8dd;
+    transform: scale(1.03);
+}
+
+/* responsive */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+    }
+
+    .imageContainer img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .heading h1 {
+        font-size: 2.2rem;
+    }
+}
